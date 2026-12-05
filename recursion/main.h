@@ -8,5 +8,6 @@ int _strlen_recursion(char *s);
 int factorial(int n);
 int _pow_recursion(int x, int y);
 int sqrt_search(int n, int low, int high);
+int prime_check(int n, int divisor);
 
 #endif
